@@ -1,25 +1,25 @@
 {
   "format": 1,
   "restore": {
-    "D:\\Programmer\\WPFDemo\\MVVMDemo\\MVVMDemo\\MVVMDemo.csproj": {}
+    "E:\\Programmer\\Github\\WPFDemo\\MVVMDemo\\MVVMDemo\\MVVMDemo.csproj": {}
   },
   "projects": {
-    "D:\\Programmer\\WPFDemo\\MVVMDemo\\MVVMDemo\\MVVMDemo.csproj": {
+    "E:\\Programmer\\Github\\WPFDemo\\MVVMDemo\\MVVMDemo\\MVVMDemo.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\Programmer\\WPFDemo\\MVVMDemo\\MVVMDemo\\MVVMDemo.csproj",
+        "projectUniqueName": "E:\\Programmer\\Github\\WPFDemo\\MVVMDemo\\MVVMDemo\\MVVMDemo.csproj",
         "projectName": "MVVMDemo",
-        "projectPath": "D:\\Programmer\\WPFDemo\\MVVMDemo\\MVVMDemo\\MVVMDemo.csproj",
-        "packagesPath": "C:\\Users\\Charo\\.nuget\\packages\\",
-        "outputPath": "D:\\Programmer\\WPFDemo\\MVVMDemo\\MVVMDemo\\obj\\",
+        "projectPath": "E:\\Programmer\\Github\\WPFDemo\\MVVMDemo\\MVVMDemo\\MVVMDemo.csproj",
+        "packagesPath": "C:\\Users\\charon\\.nuget\\packages\\",
+        "outputPath": "E:\\Programmer\\Github\\WPFDemo\\MVVMDemo\\MVVMDemo\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
-          "d:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+          "C:\\Program Files (x86)\\Microsoft\\Xamarin\\NuGet\\"
         ],
         "configFilePaths": [
-          "C:\\Users\\Charo\\AppData\\Roaming\\NuGet\\NuGet.Config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+          "C:\\Users\\charon\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Xamarin.Offline.config"
         ],
         "originalTargetFrameworks": [
           "net8.0-windows"
@@ -44,7 +44,7 @@
           "auditLevel": "low",
           "auditMode": "direct"
         },
-        "SdkAnalysisLevel": "9.0.300"
+        "SdkAnalysisLevel": "10.0.200"
       },
       "frameworks": {
         "net8.0-windows7.0": {
@@ -53,6 +53,10 @@
             "CommunityToolkit.Mvvm": {
               "target": "Package",
               "version": "[8.4.2, )"
+            },
+            "HandyControls": {
+              "target": "Package",
+              "version": "[3.6.0, )"
             }
           },
           "imports": [
@@ -66,6 +70,24 @@
           ],
           "assetTargetFallback": true,
           "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[8.0.25, 8.0.25]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Host.win-x64",
+              "version": "[8.0.25, 8.0.25]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[8.0.25, 8.0.25]"
+            },
+            {
+              "name": "Microsoft.WindowsDesktop.App.Ref",
+              "version": "[8.0.25, 8.0.25]"
+            }
+          ],
           "frameworkReferences": {
             "Microsoft.NETCore.App": {
               "privateAssets": "all"
@@ -74,7 +96,7 @@
               "privateAssets": "none"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.312/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.201/PortableRuntimeIdentifierGraph.json"
         }
       }
     }

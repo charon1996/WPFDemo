@@ -1,10 +1,15 @@
 {
   "version": 2,
-  "dgSpecHash": "YFG1jinQq2M=",
+  "dgSpecHash": "MX4mGi/uWRU=",
   "success": true,
-  "projectFilePath": "D:\\Programmer\\WPFDemo\\MVVMDemo\\MVVMDemo\\MVVMDemo.csproj",
+  "projectFilePath": "E:\\Programmer\\Github\\WPFDemo\\MVVMDemo\\MVVMDemo\\MVVMDemo.csproj",
   "expectedPackageFiles": [
-    "C:\\Users\\Charo\\.nuget\\packages\\communitytoolkit.mvvm\\8.4.2\\communitytoolkit.mvvm.8.4.2.nupkg.sha512"
+    "C:\\Users\\charon\\.nuget\\packages\\communitytoolkit.mvvm\\8.4.2\\communitytoolkit.mvvm.8.4.2.nupkg.sha512",
+    "C:\\Users\\charon\\.nuget\\packages\\handycontrols\\3.6.0\\handycontrols.3.6.0.nupkg.sha512",
+    "C:\\Users\\charon\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\8.0.25\\microsoft.windowsdesktop.app.ref.8.0.25.nupkg.sha512",
+    "C:\\Users\\charon\\.nuget\\packages\\microsoft.netcore.app.ref\\8.0.25\\microsoft.netcore.app.ref.8.0.25.nupkg.sha512",
+    "C:\\Users\\charon\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\8.0.25\\microsoft.aspnetcore.app.ref.8.0.25.nupkg.sha512",
+    "C:\\Users\\charon\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\8.0.25\\microsoft.netcore.app.host.win-x64.8.0.25.nupkg.sha512"
   ],
   "logs": []
 }
