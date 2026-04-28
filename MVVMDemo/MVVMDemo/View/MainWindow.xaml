@@ -5,7 +5,9 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:hc="https://handyorg.github.io/handycontrol"
         xmlns:local="clr-namespace:MVVMDemo.View"
+        xmlns:vm="clr-namespace:MVVMDemo.ViewModel"
         mc:Ignorable="d"
+        d:DataContext="{d:DesignInstance vm:MainWindowViewModel}"
         Title="MainWindow" Height="400" Width="600">
     <Grid>
         <Grid.RowDefinitions>
@@ -13,8 +15,8 @@
             <RowDefinition Height="Auto" />
         </Grid.RowDefinitions>
 
-        <local:StudentList  Width="300" HorizontalAlignment="Left" />
-        <local:StudentForm Width="200" HorizontalAlignment="Right" />
+        <local:StudentList  Width="300" HorizontalAlignment="Left" DataContext="{Binding StudentListViewModel}"/>
+        <local:StudentForm Width="200" HorizontalAlignment="Right" DataContext="{Binding StudentFormViewModel}"/>
         <!-- Bottom -->
         <TextBox Grid.Row="1"
           Margin="0,10,0,0"

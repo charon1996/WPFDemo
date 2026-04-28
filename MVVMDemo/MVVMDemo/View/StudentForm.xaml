@@ -4,8 +4,10 @@
              xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
              xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
              xmlns:local="clr-namespace:MVVMDemo.View"
+             xmlns:vm ="clr-namespace:MVVMDemo.ViewModel"
              xmlns:hc="https://handyorg.github.io/handycontrol"
              mc:Ignorable="d" 
+             d:DataContext="{d:DesignInstance vm:StudentFormViewModel}"
              d:DesignHeight="300" d:DesignWidth="200">
     <Border>
         <hc:UniformSpacingPanel Margin="10" Orientation="Vertical" Spacing="10" ItemHorizontalAlignment="{x:Null}">
@@ -16,7 +18,7 @@
                 </Style>
             </hc:UniformSpacingPanel.Resources>
             <TextBlock Text="Student Form" FontSize="18"/>
-            <hc:TextBox hc:TitleElement.Title="Name" Text="{Binding Name, UpdateSourceTrigger=PropertyChanged}" />
+            <hc:TextBox hc:TitleElement.Title="Name" Text="{Binding Name, UpdateSourceTrigger=PropertyChanged}"  />
             <hc:TextBox hc:TitleElement.Title="Class" Text="{Binding Class, UpdateSourceTrigger=PropertyChanged}" />
             <hc:TextBox hc:TitleElement.Title="Phone" Text="{Binding Phone, UpdateSourceTrigger=PropertyChanged}" />
             <Separator />

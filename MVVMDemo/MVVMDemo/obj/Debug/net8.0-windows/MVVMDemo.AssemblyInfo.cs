@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MVVMDemo")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+767ce894446a2889e21208e5ab7bb8f9976fe030")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+bbe7e466167247c6a647282be7bcb55423421939")]
 [assembly: System.Reflection.AssemblyProductAttribute("MVVMDemo")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MVVMDemo")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
